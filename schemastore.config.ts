@@ -17,16 +17,18 @@
  * The config composes no layers; the command supplies the engine and the
  * platform.
  *
- * **`published: false` — flip it at the first real release.** An unpublished
- * schema regenerates IN PLACE through any change, contract included, which is
- * right for a template (and for a freshly bootstrapped copy, whose identity no
- * consumer has fetched yet). The day a consumer pins the document, set
- * `published: true`: from then a contract change at the current label is
- * DRIFT, and the command refuses every write (exit 1) and names the label to
- * bump to. The response is to append that label to the identity's `versions`
- * in `src/schema/result.ts` — the previous label becomes a frozen file the
- * command verifies on every run but never regenerates. Never `--force` a
- * published schema. See `docs/04-output-schema.md`.
+ * **`drift: "open"` — switch it at the first real release.** Under `"open"` every
+ * change, contract included, is written in place, which is right for a template
+ * (and for a freshly bootstrapped copy, whose identity no consumer has fetched
+ * yet). The day a consumer pins the document, set `drift: "semantic"`: from then
+ * an annotation change is still written, but a contract change at the current
+ * label is DRIFT, and the command refuses every write (exit 1) and names the
+ * label to bump to. The response is to append that label to the identity's
+ * `versions` in `src/schema/result.ts` — the previous label becomes a frozen
+ * file the command verifies on every run but never regenerates. `"strict"`
+ * also asks for a bump on an annotation change, and explicit rules
+ * (`{ annotations: { removed: "refuse" } }`) tune each action. Never `--force`
+ * a published schema. See `docs/04-output-schema.md`.
  *
  * Objects are emitted closed (`additionalProperties: false`) by default: the
  * payload is exactly what `RunResult` encodes.
@@ -44,7 +46,7 @@ export default defineConfig({
 		[RunResultIdentity.name]: {
 			schema: RunResult,
 			hosted: RunResultIdentity,
-			published: false,
+			drift: "open",
 		},
 	},
 });

@@ -1,0 +1,24 @@
+# The action's build, read by `effected action build` (@effected/plugin). The
+# turbo `build:prod` task is the only sanctioned way to run it, so the typecheck
+# and the schema build always come first: `pnpm build`.
+
+[action.entries]
+main = "src/main.ts"
+post = "src/post.ts"
+
+[action.build]
+minify = true
+# `ignore` and `externals` are added PER-NEED, never pre-emptively — an inert
+# entry teaches the next reader that cargo-culting is fine. When a dependency
+# legitimately needs one, document WHY at the entry with a forensic comment
+# (what breaks without it, and how you proved it). See
+# docs/03-bundler-notes.md for the recorded cases from the silk-* actions.
+
+[action.persistLocal]
+enabled = true
+path = ".github/actions/local"
+# The act boilerplate (.actrc and .github/workflows/act-test.yml) is owned by
+# hand here: act-test.yml carries a `permissions` block, the `guests` rehearsal
+# and the schema-validation steps the generated stub does not. With the template
+# on, a deleted file would be regenerated as the stub, so it is off.
+actTemplate = false

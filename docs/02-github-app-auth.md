@@ -21,7 +21,7 @@ runs:
   post: dist/post.js
 ```
 
-Also add `pre: "src/pre.ts"` to the `entries` in `action.config.ts`, and `@effected/github` to `dependencies` (`GitHubApp.layer` lives there).
+Also add `pre = "src/pre.ts"` to `[action.entries]` in `effected.toml`, and `@effected/github` to `dependencies` (`GitHubApp.layer` lives there).
 
 ### 2. `src/pre.ts` — provision, verify scopes, persist
 
@@ -55,6 +55,8 @@ if (process.env.GITHUB_ACTIONS) {
  await Action.run(pre, { layer: PreLive });
 }
 ```
+
+`GitHubApp.layer` (like every live `@effected/github` layer) requires an `HttpClient`, and a `Signature` for the app JWT. You provide neither: `Action.run`'s `layer` option may require anything the default runtime provides, and `ActionRuntime.layer` includes both. A test that builds these layers outside `Action.run` must provide them itself. `Action.run` also holds this layer open until the program has finished and its failure has been reported, so a finalizer in it sees the run's real exit.
 
 `GitHubToken.provision` mints the installation token, masks it, and persists the envelope to `ActionState` under its own key — you never model it in `state.ts`.
 
@@ -90,4 +92,4 @@ yield* GitHubToken.dispose().pipe(
 
 ## The remove recipe (back to token-minimal)
 
-Delete `src/pre.ts`; drop the `pre:` line from `action.yml` and `action.config.ts`; remove the two `app-*` inputs; replace `GitHubToken.clientLayer()` with a client built from a plain `github-token` input (or drop the API dependency entirely); remove the dispose block and the `GitHubApp.layer` option from `post.ts`; drop `@effected/github` if nothing else imports it (the dependency-honesty test will remind you).
+Delete `src/pre.ts`; drop the `pre:` line from `action.yml` and the `pre` entry from `effected.toml`; remove the two `app-*` inputs; replace `GitHubToken.clientLayer()` with a client built from a plain `github-token` input (or drop the API dependency entirely); remove the dispose block and the `GitHubApp.layer` option from `post.ts`; drop `@effected/github` if nothing else imports it (the dependency-honesty test will remind you).

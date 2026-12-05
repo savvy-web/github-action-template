@@ -54,7 +54,7 @@ jobs:
       - name: Test
         run: pnpm ci:test
 
-      - name: Validate action.yml against the built entries
+      - name: Validate action.yml and the committed bundles
         run: pnpm validate
 
   dist-freshness:
@@ -107,8 +107,9 @@ jobs:
 
       # `effected schema check` is the identical walk to `effected schema build` with no
       # writes. It exits 1 when a build would write anything (a stale or missing
-      # document), when a published label's contract drifted (bump the version,
-      # never force), or when the ajv strict gate or structural lint fails —
-      # and it appends a report table to the job's step summary.
+      # document), when a pinned label's contract drifted under a `semantic` or
+      # `strict` drift rule (bump the version, never force), or when the ajv
+      # strict gate or structural lint fails — and it appends a report table to
+      # the job's step summary.
       - name: Check the published JSON Schema
         run: pnpm schema:check

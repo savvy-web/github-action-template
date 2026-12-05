@@ -8,7 +8,7 @@ The `greeting` output is a plain string. The `result` output is **JSON with a pu
 | --- | --- |
 | `src/schema/result.ts` | `RunResultIdentity` (a `HostedSchema`: where the document lives and which version is current), `RunResult` (the one `Schema.Class` — the codec `setJson` encodes through AND the source the document is generated from) and `toRunResult` (the pure projection from the internal model). |
 | `src/schema/outputs.ts` | `emitOutputs` passes `RunResult` to `ActionOutputs.setJson`, which takes the schema as its **encoder**. |
-| `schemastore.config.ts` | The `defineConfig` value the `effected schema` command reads: one entry, keyed by `RunResultIdentity.name`, `hosted: RunResultIdentity`, `published: false`. |
+| `schemastore.config.ts` | The `defineConfig` value the `effected schema` command reads: one entry, keyed by `RunResultIdentity.name`, `hosted: RunResultIdentity`, `drift: "open"`. |
 | `schemas/<version>/github-action-template-<version>.json` | The committed document. Generated; never hand-edited. |
 
 ## One identity, one schema
@@ -28,23 +28,25 @@ pnpm schema:check   # effected schema check — the drift gate, no writes (CI ru
 
 Both are the `effected schema` command from [`@effected/plugin`](https://github.com/spencerbeggs/effected/tree/main/packages/plugin), which finds `schemastore.config.ts` by walking upward from the working directory. Everything between "an Effect Schema" and "a committed file" belongs to the kit: [`@effected/schemastore`](https://github.com/spencerbeggs/effected/tree/main/packages/schemastore)'s pipeline generates, lints, validates under ajv strict mode, classifies the change against the file on disk, and writes only when the parsed content moved. This repository writes the identity and the config and nothing else — no generator script, no hand-rolled Draft-07 lowering, no drift-policy code, no drift test. `pnpm build` runs `schema:build` first (a turbo dependency of `build:prod`), and the `Test` workflow's schema-freshness job runs `pnpm schema:check`, which exits `1` whenever a build would write anything. The `Local Test` workflow additionally validates the action's real `result` payloads against the committed document they name.
 
-## `published`: the lifecycle switch
+## `drift`: the lifecycle switch
 
-The entry ships `published: false`. An unpublished schema **regenerates in place** through any change, contract included — right for a template, and right for a freshly bootstrapped copy, whose identity no consumer has fetched yet. While it is unpublished, change `RunResult` freely: `pnpm schema:build` rewrites `schemas/1.0.0/…` and you commit it.
+The entry ships `drift: "open"`. Under `"open"` every change, contract included, is **written in place** — right for a template, and right for a freshly bootstrapped copy, whose identity no consumer has fetched yet. While it is open, change `RunResult` freely: `pnpm schema:build` rewrites `schemas/1.0.0/…` and you commit it.
 
-**Flip it at the first real release** — the day a consumer can pin the document:
+**Switch it at the first real release** — the day a consumer can pin the document:
 
-1. Set `published: true` on the entry in `schemastore.config.ts` and commit.
+1. Set `drift: "semantic"` on the entry in `schemastore.config.ts` (the kit's default when `drift` is left out) and commit.
 
-From then on a published label never changes its contract in place. Under the default `semantic` drift policy, a contract change (anything a validator asserts, including `default`, `examples`, `readOnly`, `writeOnly`) makes `build` and `check` exit `1` and write nothing, printing `DRIFT contract at published 1.0.0 → suggest 1.1.0`. An annotation-only change (a `description` edit) still rewrites the file in place. The response to drift is a version bump, never `--force`:
+From then on a pinned label never changes its contract in place. Under `"semantic"`, an annotation-only change (a `description` edit) still rewrites the file, but a contract change (anything a validator asserts, including `default`, `examples`, `readOnly`, `writeOnly`) makes `build` and `check` exit `1` and write nothing, printing `DRIFT contract at 1.0.0, needs a version bump → suggest 1.1.0`. The response to drift is a version bump, never `--force`:
 
 1. Append the suggested label to `RunResultIdentity`'s `versions` in `src/schema/result.ts` — `versions: ["1.0.0", "1.1.0"]`. The newest label is current; the previous one becomes a **frozen** file the command verifies on every run (it exists and declares its derived `$id`) and never regenerates.
 2. Run `pnpm schema:build` and commit the new document beside the old one. Payloads now carry the new `$id` automatically.
 
+The other presets are `"strict"` (an annotation change needs a bump too) and explicit rules, `drift: { annotations: { removed: "refuse" } }`, which also refuses a lost `title` or `description`. A `published` key no longer exists: `defineConfig` fails with `ConfigLoadError` (exit `2`), naming `drift`. `--force` means `--drift=open` and has no place against a published schema.
+
 ## When the check goes red
 
 - **`would write (annotations|contract)`** — the committed document is stale. If the schema changed on purpose, run `pnpm schema:build` and commit. If it changed by accident — a field renamed in a refactor, a type widened — revert it.
-- **`DRIFT contract at published …`** — the contract moved on a published label. Bump the version as above.
+- **`DRIFT contract at <label>, needs a version bump`** — the contract moved on a pinned label under `"semantic"` or `"strict"`. Bump the version as above.
 - **A gate failure** (a lint warning or an ajv strict-mode finding) — the document would be broken for the editors it serves. `--force` does not override it; fix the schema.
 
 Never hand-edit the committed document to make the check pass. That is the one action that makes the committed file stop describing what the action emits, which is exactly the failure the check exists to catch. Comparison is by parsed content, so a formatter reflowing the committed JSON is not drift.

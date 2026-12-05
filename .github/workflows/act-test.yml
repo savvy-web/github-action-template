@@ -12,7 +12,7 @@ concurrency:
   cancel-in-progress: true
 
 # The self-dogfood loop: the action runs ITSELF, from the committed
-# persistLocal bundle (.github/actions/local), on a real runner. Runnable on a
+# `[action.persistLocal]` bundle (.github/actions/local), on a real runner. Runnable on a
 # laptop with `act` (see .actrc) or from the Actions tab, and on every pull
 # request.
 #

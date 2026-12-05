@@ -27,9 +27,9 @@ This template is a **working** GitHub Action built on the [`@effected`](https://
 ```sh
 pnpm install         # configDependencies provide the effect catalogs
 pnpm test            # vitest + strict coverage; the structural guards run here
-pnpm build           # turbo → types:check + schema:build → github-action-builder → dist/ + .github/actions/local/
+pnpm build           # turbo → types:check + schema:build → effected action build → dist/ + .github/actions/local/
 pnpm local           # run the built dist/ main then post over temp runner files (input=value …, --debug)
-pnpm validate        # builder sanity checks against action.yml
+pnpm validate        # effected action build --check: action.yml + entries validated, committed bundles compared with a fresh build, nothing written
 pnpm schema:build    # regenerate schemas/ from src/schema/result.ts (effected schema build)
 pnpm schema:check    # the drift gate, on its own (effected schema check; CI runs it)
 ```
@@ -40,7 +40,7 @@ pnpm schema:check    # the drift gate, on its own (effected schema check; CI run
 
 1. **Freeze the I/O contract first.** Edit `action.yml`, then let the failing sync tests walk you through `schema/inputs.ts` and `schema/outputs.ts` — names AND defaults are checked against the manifest. Prefer line-list inputs (`guests` is the example); reach for a JSON input only for genuinely nested structure — and then publish its schema (the `effected` plugin's skills cover this).
 2. **Add a step per concern** under `src/steps/`, deciding its failure posture at design time: fail the job, degrade to a warning (see `write-summary.ts`), or double-net it (see `post.ts`). An error class exists only if the step constructs it.
-3. **Publish structured output through one schema and one identity.** `src/schema/result.ts` is both the `setJson` encoder and the source the committed JSON Schema is generated from, and its `HostedSchema` names the document; never write a second shape for it. Flip the entry to `published: true` at your first real release. No structured output? [Remove it](./04-output-schema.md#remove-the-structured-output).
+3. **Publish structured output through one schema and one identity.** `src/schema/result.ts` is both the `setJson` encoder and the source the committed JSON Schema is generated from, and its `HostedSchema` names the document; never write a second shape for it. Switch the entry from `drift: "open"` to `drift: "semantic"` at your first real release. No structured output? [Remove it](./04-output-schema.md#remove-the-structured-output).
 4. **Keep every rendered string in `format.ts`** and every skipped step logging `Step: X — SKIPPED: <reason>` — the program suite asserts on the log stream.
 5. **Add services to `makeAppLayer`** only when the default runtime doesn't already provide them — and keep `__test__/unit/layers/app.test.ts` green: it is a compile-time, two-sided proof that neither the layer nor the program requires anything `Action.run` does not supply.
 6. Need GitHub App credentials? Follow [the App-auth chapter](./02-github-app-auth.md).

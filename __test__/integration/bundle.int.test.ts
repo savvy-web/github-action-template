@@ -6,6 +6,10 @@ import { RunResultIdentity } from "../../src/schema/result.js";
 import { readActionManifest, runBundle } from "../utils/runner.js";
 
 /**
+ * @module-tag int
+ */
+
+/**
  * Bundle truth: the COMMITTED `dist/` — what the runner actually executes —
  * run end to end as two real Node processes, `main` then `post`.
  *

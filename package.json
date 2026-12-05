@@ -2,7 +2,7 @@
 	"name": "@savvy-web/github-action-template",
 	"version": "0.0.0",
 	"private": true,
-	"description": "Template repository for building a GitHub Marketplace action on the @effected Effect v4 kit with @savvy-web/github-action-builder.",
+	"description": "Template repository for building a GitHub Marketplace action on the @effected Effect v4 kit with @effected/plugin.",
 	"homepage": "https://github.com/savvy-web/github-action-template#readme",
 	"bugs": {
 		"url": "https://github.com/savvy-web/github-action-template/issues"
@@ -16,7 +16,7 @@
 	"type": "module",
 	"scripts": {
 		"build": "turbo run build:prod --log-order=grouped",
-		"build:prod": "github-action-builder build",
+		"build:prod": "effected action build",
 		"changeset": "changeset",
 		"ci:build": "CI=\"true\" turbo run build:prod --log-order=grouped --output-logs=full",
 		"ci:test": "CI=\"true\" vitest run --coverage",
@@ -35,8 +35,8 @@
 		"test:coverage": "vitest run --coverage",
 		"test:watch": "vitest --watch",
 		"typecheck": "turbo run types:check --log-prefix=none --log-order=grouped",
-		"types:check": "tsc --noEmit",
-		"validate": "github-action-builder validate"
+		"types:check": "effect-tsgo tsc --noEmit",
+		"validate": "effected action build --check"
 	},
 	"dependencies": {
 		"@effect/platform-node": "catalog:effected",
@@ -47,10 +47,9 @@
 	"devDependencies": {
 		"@effect/vitest": "catalog:effected",
 		"@effected/plugin": "catalog:effected",
-		"@okfit/plugin": "^0.6.3",
-		"@savvy-web/github-action-builder": "^2.4.26",
-		"@savvy-web/silk": "^5.1.13",
-		"@vitest-agent/plugin": "^6.3.2"
+		"@okfit/plugin": "catalog:okfit",
+		"@savvy-web/silk": "catalog:silk",
+		"@vitest-agent/plugin": "catalog:vitest-agent"
 	},
 	"engines": {
 		"node": ">=24.11.0"
@@ -58,7 +57,7 @@
 	"devEngines": {
 		"packageManager": {
 			"name": "pnpm",
-			"version": "12.25.1",
+			"version": "12.26.0",
 			"onFail": "download"
 		},
 		"runtime": [
