@@ -6,8 +6,8 @@ importers:
   .:
     configDependencies:
       '@effected/pnpm-plugin-effected':
-        specifier: 0.31.2
-        version: 0.31.2
+        specifier: 0.31.3
+        version: 0.31.3
       '@okfit/pnpm-plugin-okfit':
         specifier: 0.1.6
         version: 0.1.6
@@ -27,8 +27,8 @@ importers:
 
 packages:
 
-  '@effected/pnpm-plugin-effected@0.31.2':
-    resolution: {integrity: sha512-KSKTLOcgJn8mmvx1ma5Q53qljmdx1qsgioqvX6EmHvwkdZo7RxXHzMqLScMx4hDNPK8yjvUTPovdDgo9xeFldw==}
+  '@effected/pnpm-plugin-effected@0.31.3':
+    resolution: {integrity: sha512-CvuvA9vG1Ef5fuHa3kccfObIGSZqizfS62I+tx1qzLNmBf8KL7DQl/JSiC09TkUPav4QyWntbl+W7i4XAlKfMA==}
 
   '@okfit/pnpm-plugin-okfit@0.1.6':
     resolution: {integrity: sha512-KwnE5xegGvHe+EDUPlqhdKOHpzru2vVXfPpYf7T1SN7LeDOZUwISSwlsI7oTb+WukLMuMiE9I4L9bmz8YaSGuw==}
@@ -137,7 +137,7 @@ packages:
 
 snapshots:
 
-  '@effected/pnpm-plugin-effected@0.31.2': {}
+  '@effected/pnpm-plugin-effected@0.31.3': {}
 
   '@okfit/pnpm-plugin-okfit@0.1.6': {}
 
@@ -230,14 +230,14 @@ catalogs:
       specifier: 4.2.1
       version: 4.2.1
     '@effected/github-actions':
-      specifier: ^0.46.6
-      version: 0.46.6
+      specifier: ^0.46.7
+      version: 0.46.7
     '@effected/plugin':
-      specifier: ^0.16.2
-      version: 0.16.2
+      specifier: ^0.17.0
+      version: 0.17.0
     '@effected/schemastore':
-      specifier: ^0.38.1
-      version: 0.38.1
+      specifier: ^0.38.2
+      version: 0.38.2
     effect:
       specifier: 4.2.1
       version: 4.2.1
@@ -288,7 +288,7 @@ overrides:
   '@effected/*>@effect/vitest:prod': 4.2.1
   '@effected/*>effect:prod': 4.2.1
 
-pnpmfileChecksum: sha256-Ktb1/7B86svjyy+CI+khjasGR59y1K0vIe7xj9YqVMQ=
+pnpmfileChecksum: sha256-k8xbXMx6rMuqmJLgbzc8XokSQ5ftK3G2PO7alXQJFHs=
 
 importers:
 
@@ -299,10 +299,10 @@ importers:
         version: 4.2.1(effect@4.2.1)(redis@6.4.0)
       '@effected/github-actions':
         specifier: catalog:effected
-        version: 0.46.6(@effect/platform-node@4.2.1(effect@4.2.1)(redis@6.4.0))(@effected/jsonc@0.27.0(effect@4.2.1))(@effected/toml@0.24.0(effect@4.2.1))(effect@4.2.1)(supports-color@8.1.1)
+        version: 0.46.7(@effect/platform-node@4.2.1(effect@4.2.1)(redis@6.4.0))(@effected/jsonc@0.27.0(effect@4.2.1))(@effected/toml@0.24.0(effect@4.2.1))(effect@4.2.1)(supports-color@8.1.1)
       '@effected/schemastore':
         specifier: catalog:effected
-        version: 0.38.1(effect@4.2.1)
+        version: 0.38.2(effect@4.2.1)
       effect:
         specifier: catalog:effected
         version: 4.2.1
@@ -312,13 +312,13 @@ importers:
         version: 4.2.1(effect@4.2.1)(vitest@5.1.2)
       '@effected/plugin':
         specifier: catalog:effected
-        version: 0.16.2(@effect/tsgo@0.74.4)(@types/node@26.6.12)(effect@4.2.1)(tsx@4.23.16)(typescript@7.1.0-beta)
+        version: 0.17.0(@effect/tsgo@0.79.0)(@types/node@26.6.12)(effect@4.2.1)(tsx@4.23.16)(typescript@7.1.0-beta)
       '@okfit/plugin':
         specifier: catalog:okfit
         version: 0.6.16(redis@6.4.0)
       '@savvy-web/silk':
         specifier: catalog:silk
-        version: 5.1.22(@changesets/cli@3.2.0)(@commitlint/cli@21.3.0(conventional-commits-parser@7.1.5)(typescript@7.1.0-beta))(@commitlint/config-conventional@21.3.0)(@types/bun@1.5.0)(@types/node@26.6.12)(@vitest/coverage-istanbul@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/expect@5.1.2)(husky@9.1.7)(lint-staged@17.7.0)(markdownlint-cli2-formatter-codequality@0.0.8(markdownlint-cli2@0.24.2(supports-color@8.1.1)))(markdownlint-cli2@0.24.2(supports-color@8.1.1))(react@19.3.1)(redis@6.4.0)(tsx@4.23.16)(turbo@2.11.17)(typescript@7.1.0-beta)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1))(vitest@5.1.2)
+        version: 5.1.22(@changesets/cli@3.2.0)(@commitlint/cli@21.3.0(conventional-commits-parser@7.1.6)(typescript@7.1.0-beta))(@commitlint/config-conventional@21.3.0)(@types/bun@1.5.0)(@types/node@26.6.12)(@vitest/coverage-istanbul@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/expect@5.1.2)(husky@9.1.7)(lint-staged@17.7.0)(markdownlint-cli2-formatter-codequality@0.0.8(markdownlint-cli2@0.24.2(supports-color@8.1.1)))(markdownlint-cli2@0.24.2(supports-color@8.1.1))(react@19.3.1)(redis@6.4.0)(tsx@4.23.16)(turbo@2.11.17)(typescript@7.1.0-beta)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1))(vitest@5.1.2)
       '@vitest-agent/plugin':
         specifier: catalog:vitest-agent
         version: 7.0.9(@effected/jsonc@0.27.0(effect@4.2.1))(@effected/toml@0.24.0(effect@4.2.1))(@effected/yaml@0.34.2(effect@4.2.1))(@vitest/coverage-istanbul@5.1.2)(@vitest/coverage-v8@5.1.2)(ink@8.0.0(react@19.3.1))(react@19.3.1)(redis@6.4.0)(vitest@5.1.2)
@@ -492,20 +492,20 @@ packages:
     resolution: {integrity: sha512-3tg5Ea8vNvA1a1oBoyTcRXNJwVWZec9LBxud8XYmljNeYtya2ZToaGUyFlAfctiHIHDmf1Ijq5F8zXmnEY9r2w==}
     engines: {node: '>=22.12.0'}
 
-  '@conventional-changelog/git-client@3.2.0':
-    resolution: {integrity: sha512-sD/E0vzpkoDz/dqM1Hhv0ihC4KBw6RXjefeO8SG1XrX+wGkMxe1pKeedkKDPCtr2JjuhbuS9aJNgOvnT8hbeBw==}
+  '@conventional-changelog/git-client@3.2.1':
+    resolution: {integrity: sha512-g1CPcBO0NroS+gKeVqdFsLBwc4CJ2R8h9ZF8QgJi1Ou4UA3WDrSe6X/lc++YAlg+plU8NYSWPqXFambHZGvIVw==}
     engines: {node: '>=22'}
     peerDependencies:
       conventional-commits-filter: ^6.0.1
-      conventional-commits-parser: ^7.1.3
+      conventional-commits-parser: ^7.1.6
     peerDependenciesMeta:
       conventional-commits-filter:
         optional: true
       conventional-commits-parser:
         optional: true
 
-  '@conventional-changelog/template@1.4.1':
-    resolution: {integrity: sha512-mHyyEL0eIEqJ6+aF24+AdZRo4bu4W5GdUiCiCx5X7kfDY51ye8GQJ264uOINObrRSKxtSRCOWPpl9hbOy4UzxQ==}
+  '@conventional-changelog/template@1.4.2':
+    resolution: {integrity: sha512-yi7WlxTPq/SzXDCAKAo5IaaacwUh7qiWyosGKbnBrSUIs3gh/ygQ4kV1AQ7OoVDQBF9qmwGxpfvyEosws9abKQ==}
     engines: {node: '>=22'}
 
   '@effect/platform-node-shared@4.2.1':
@@ -526,43 +526,43 @@ packages:
     peerDependencies:
       effect: ^4.2.1
 
-  '@effect/tsgo-darwin-arm64@0.74.4':
-    resolution: {integrity: sha512-oQ4Y8v+LuJuEg0FcYqyIPgQpWRX4a/IwWn7Qzc6ZsHysGpbyu/X0q4RRAnSEee6Ayys+Vq5/YrW9xqzyJ/fZOg==}
+  '@effect/tsgo-darwin-arm64@0.79.0':
+    resolution: {integrity: sha512-8g36Kk9yACuKv4NX6+sZzjv3OdPRkmsE7WFkjZl6K3Y9Rh78AQ6QzoSto3qntpWM7502RbZ2aeGyy88e2ZOhZw==}
     cpu: [arm64]
     os: [darwin]
 
-  '@effect/tsgo-darwin-x64@0.74.4':
-    resolution: {integrity: sha512-eiBrnrnNdhNgnbOvGUJVw2jF6eooMEXNQ82E9tmDnXXIBOrU8eOlaE6motKGj25OmjvWCKu2kE5Hs7P5FJym/Q==}
+  '@effect/tsgo-darwin-x64@0.79.0':
+    resolution: {integrity: sha512-DLoBI76Hk8+BK/V7rp+rAsx2p7HW5aQhTiWQK5eib73IYOzNjlNNlK/kQBSBXEtSr53nv7ObcUTuOpZIT7UuWg==}
     cpu: [x64]
     os: [darwin]
 
-  '@effect/tsgo-linux-arm64@0.74.4':
-    resolution: {integrity: sha512-RrYJ5zquWqjj9QTTPvFPVjcMbBJwmFfkyqbFmDHNHjpZVNUhZZyUeyLFu29nlszHHU6gr43i5P+0GIKPoHEHaA==}
+  '@effect/tsgo-linux-arm64@0.79.0':
+    resolution: {integrity: sha512-m0bMIocyDvzofpUtHA27fIV9lz7vjKueb1MNU1PoQOf0Zvm4wdUhiAqo0wRsYMgLnZRwhySn+tEkpan3MzGZhg==}
     cpu: [arm64]
     os: [linux]
 
-  '@effect/tsgo-linux-arm@0.74.4':
-    resolution: {integrity: sha512-U8t2ZhEbkoO1dlUqgzxcuD7g9sc1jvVwLAfo8Xzt1io+I7jR+2zaDRuMT0if2KJG1xTsRs0E2QbpY9Kzl1qE9w==}
+  '@effect/tsgo-linux-arm@0.79.0':
+    resolution: {integrity: sha512-a8KtJXcswIYpGLJUK4GvBkmXgZV9qDIvSyCSvzHpxCkuzjCEvUfZAVt8h/vQO9EXaHcPG/8/I9s5jz8PkTN+WQ==}
     cpu: [arm]
     os: [linux]
 
-  '@effect/tsgo-linux-x64@0.74.4':
-    resolution: {integrity: sha512-Gpl2Lnx6TSdcZXPkgFLQW7TQd66tzLf8AEBMS/H/uA6YIxSWFRFYpQnDAhhcxaTLkLY478T+ZBC+c5ULhXiHVw==}
+  '@effect/tsgo-linux-x64@0.79.0':
+    resolution: {integrity: sha512-gzbCDoTibVHeJwSwgigaK0rwcMnxG13l1o0detpJfZ+82rXRr1qZAPvvXrMJI6AruD2MUUX7YBRDxJ+Lo1JPPA==}
     cpu: [x64]
     os: [linux]
 
-  '@effect/tsgo-win32-arm64@0.74.4':
-    resolution: {integrity: sha512-Owm1ISwB5qx7qitzXcuMOuoOgUGsYfzTiuK+eS0Z3OCRmdW/YICKYdF7CDmh4RzA3kjYuaf1xK2gnepdOKWTzg==}
+  '@effect/tsgo-win32-arm64@0.79.0':
+    resolution: {integrity: sha512-ClfSLKFAHUxcx6QwrVxLXxN7BU+Yp9v+X0Enjps9PKHYOZDvVlKKAa2/Wtehlsj9xP95byIEZrc0TmRK+ldACg==}
     cpu: [arm64]
     os: [win32]
 
-  '@effect/tsgo-win32-x64@0.74.4':
-    resolution: {integrity: sha512-tvHVEwAV73h2w3DcRx6J3Lov40NZ5Vv1azeebU8jIVCa0mf/yO2w7PdSDr5Wv6biWsmZfkXiu7z5QKEY1mY6uA==}
+  '@effect/tsgo-win32-x64@0.79.0':
+    resolution: {integrity: sha512-ks/2YurLlS4YiSizksaiqEcEoGzsBTMzubnfIFA0ezZZzEmltncgPRXdUU7mOOGRD3ohCcpKA86xkMaX+0qQDg==}
     cpu: [x64]
     os: [win32]
 
-  '@effect/tsgo@0.74.4':
-    resolution: {integrity: sha512-9z1FnAE+opu3XRHOF0f79/4ajdUTdXGimOfKS18YJnEMfXngykp5tZpBkS3T4JcDIO8Jt0ouoZ4ZFlbuLrlqog==}
+  '@effect/tsgo@0.79.0':
+    resolution: {integrity: sha512-+9FsYe09SKjfN1SGisNFQpmg8D2pR/n/hVpswrS0NSP8ehJMKMG215/JyBYFPGQsLyYjm48u4FPuY4m3IrnXcg==}
     hasBin: true
 
   '@effect/vitest@4.2.1':
@@ -787,6 +787,12 @@ packages:
     peerDependencies:
       effect: ~4.2.0
 
+  '@effected/files@0.15.1':
+    resolution: {integrity: sha512-wJdkQ52lmoFoxSMuhpVtjMgBaWRt1cKNGPmMwcD349IsUm3UsiX44TtmhGGizHRlJBZMk0St79QbRwdu53jppg==}
+    engines: {node: '>=24.11.0'}
+    peerDependencies:
+      effect: ~4.2.0
+
   '@effected/git@0.46.0':
     resolution: {integrity: sha512-QyQVxzHwMOs0nl9+XDbr7HMKyLPiOik7pWAUhBeaMXQ8WpDTMWjJRV4s99NxEgM00xDq1VDGiLuAidGxxiXUmw==}
     engines: {node: '>=24.11.0'}
@@ -805,8 +811,14 @@ packages:
     peerDependencies:
       effect: ~4.2.0
 
-  '@effected/github-actions@0.46.6':
-    resolution: {integrity: sha512-nDSo+ABAEvth5dKoOiUEmdfnZ2oVtlyR57ZpoKGZ5Ao49hrcd0B58lZalDcT3lW6BPNEQQUIej7j3JGh+dIyCg==}
+  '@effected/git@0.49.4':
+    resolution: {integrity: sha512-p+OMT+u+TZLPuhhdcq20bLmmeQm5wgbo9nwjWeHC4egf9V3Hdbzc3+GfkYYT7Vt0urRy5OOmA70Y2Y8jqc/c+A==}
+    engines: {node: '>=24.11.0'}
+    peerDependencies:
+      effect: ~4.2.0
+
+  '@effected/github-actions@0.46.7':
+    resolution: {integrity: sha512-w5vsh82JYxWk5jdmR2XCcu7NhKl4NLscp7f6WmGNgibQfrUC10zzHu8JfCecLzQaM00SrKdSatdP3jIsbXaYeg==}
     engines: {node: '>=24.11.0'}
     peerDependencies:
       '@effect/platform-node': ~4.2.0
@@ -834,8 +846,8 @@ packages:
     peerDependencies:
       effect: ~4.2.0
 
-  '@effected/github@0.41.0':
-    resolution: {integrity: sha512-ZYYYjZXeiju7Uel7JdAYqTW9wJBHX4QgNxkwOoP/tvgOwssLg2tGYFtHnxo7v8e26bM6Dh1LEo+vBIqI1XZf8g==}
+  '@effected/github@0.42.0':
+    resolution: {integrity: sha512-dvAiXBGeQUb8weVnocbRoadKEVDf1Y8slHj03vBfBD3SoC6Ljnq0lF39y1bLFNkSmknlfGLhQZ1CrLZ94KaELA==}
     engines: {node: '>=24.11.0'}
     peerDependencies:
       effect: ~4.2.0
@@ -1043,18 +1055,24 @@ packages:
     peerDependencies:
       effect: ~4.2.0
 
+  '@effected/package-json@0.35.13':
+    resolution: {integrity: sha512-MpEagDpCm7BqBtitE5QxjNTqmRbgorTZVdSkBzIm7squXC8NFry3d3+KbIR65ImV7sPDC55wQG+oOqFm7Zsqcw==}
+    engines: {node: '>=24.11.0'}
+    peerDependencies:
+      effect: ~4.2.0
+
   '@effected/package-json@0.35.5':
     resolution: {integrity: sha512-lOsmAYNQHlPeiqI1Hf0nWhABZHSJvOfabM3B2ZvFhJq8h0cgt2vaAosA+lfx7/HJm3RiGwHSEyYxHS5hN/UdWA==}
     engines: {node: '>=24.11.0'}
     peerDependencies:
       effect: ~4.2.0
 
-  '@effected/plugin@0.16.2':
-    resolution: {integrity: sha512-s3qklvD8QUlHZaxahbkiRv8jw9DrKBpuNtkZ1daHyTfAb4iRs/L44LRliDmyzlDbqDzSlWKeoDXVZj1kzclMmQ==}
+  '@effected/plugin@0.17.0':
+    resolution: {integrity: sha512-7y6W3HEIcZPYpr4OGbhc6r8y4VpDmUG8/pj8JQXE4xq9w4Sby5FMxw4aiDpHXew6tuvH36cQbwcmQXzEk9CvxA==}
     engines: {node: '>=24.11.0'}
     hasBin: true
     peerDependencies:
-      '@effect/tsgo': ^0.74.0
+      '@effect/tsgo': ^0.79.0
       '@resvg/resvg-js': ^2.6.2
       '@types/node': ^26.6.0
       effect: ~4.2.0
@@ -1084,8 +1102,8 @@ packages:
       '@effected/semver': ^0.26.0
       effect: ~4.2.0
 
-  '@effected/sbom@0.24.5':
-    resolution: {integrity: sha512-j+GPxWLQJe1VqlymXL0m51nkpPt7k03fGx/y8aGDiSs/sSUze8sx01JrZYtSfzv2HIU48WbTwQzHdG0HK9CSJg==}
+  '@effected/sbom@0.24.6':
+    resolution: {integrity: sha512-0e6bNLUXLj1ek+dWx6A/GblqnoTc6EYm1MirqtTlaBDDobAfMcjR7tZN9PHGNNC6cqWJiRPw8zXfYp55uWGi/Q==}
     engines: {node: '>=24.11.0'}
     peerDependencies:
       effect: ~4.2.0
@@ -1096,8 +1114,8 @@ packages:
     peerDependencies:
       effect: ~4.2.0
 
-  '@effected/schemastore@0.38.1':
-    resolution: {integrity: sha512-yYcFx/VNtLtd063P8rr2SPpcRpk8kSR2yeWtaHO6iMb785/JtYRg3e0MOnU7Z7hbcNlvIQZJ+WqF8Wsdt75PLA==}
+  '@effected/schemastore@0.38.2':
+    resolution: {integrity: sha512-bY/c2b+j4Wk27IgRrXAGfhWLQN1rGMyhj6ypsqGTlHTFQce7mp8o8gaTHYjFo42Z239dLkBzNmX7rtAVaJJIoQ==}
     engines: {node: '>=24.11.0'}
     peerDependencies:
       effect: ~4.2.0
@@ -1136,8 +1154,8 @@ packages:
     peerDependencies:
       effect: ~4.2.0
 
-  '@effected/templates@0.24.3':
-    resolution: {integrity: sha512-428fc2b0MUc44Qo3na+URUfCB54KW4YeO2vLX1yQdxHQuyjYx3vZzTp3YK1DPkmLCY6pVlI2RPU28urTToGi8g==}
+  '@effected/templates@0.24.4':
+    resolution: {integrity: sha512-WmNJnbBHzVGt6VqsB3954aVGHouwmOArcZ8e31E2VcbPEoj6m6QIC9z0wsDIylSYZ7F+R3HFyoiYElxgJxMc+g==}
     engines: {node: '>=24.11.0'}
     peerDependencies:
       effect: ~4.2.0
@@ -1840,8 +1858,8 @@ packages:
     resolution: {integrity: sha512-dvNoRKLijXnD0XoJAz94pbNuB5GQgDr55UhpSPhffDkTT0Cmcqh9jSCOtwfT2d4H6MI9E7c4SgtMuJXZ6F3c6A==}
     engines: {node: '>=22'}
 
-  '@simple-libs/stream-utils@2.0.0':
-    resolution: {integrity: sha512-fCTuZK4QBa+39Oz9l4OGfJfz+GpwCp3AqO7Zch3to99xHPgstVsRFpeQ8LNd2o1Gv8raL2mCFwiaHh7bFSp5DQ==}
+  '@simple-libs/stream-utils@2.0.1':
+    resolution: {integrity: sha512-9UmAXNphfTtCuaecuE3TSfLxRL2v5Tc2N9DrAtGP0Zr/y6z3m3F/LytrO+8OvuxgV+W0vMrp2y7cOQEHmJAq3g==}
     engines: {node: '>=22'}
 
   '@sindresorhus/merge-streams@4.0.0':
@@ -2343,16 +2361,16 @@ packages:
     resolution: {integrity: sha512-GW4qUsfFo59d0HbUibDlWv5wPz+vAAcaTWbKIuKCf0JkC7wWkSyf8f13IpXn5JkeMlB2P8iTSSIjwXljorg2vA==}
     engines: {node: '>=22'}
 
-  conventional-changelog-angular@9.4.1:
-    resolution: {integrity: sha512-sV9p9DTo6dC5dnzNaJfdGr+bn6FhIh2DDQJo5gEV8kgSnPNcKERrQj3hmx5lru37bANn3twXT+6qlAF9mUQ49Q==}
+  conventional-changelog-angular@9.4.2:
+    resolution: {integrity: sha512-GqQSO787JLLgI8MMoJUbtTbFfdMUR7P6PUBg+p4fpcFmfWm/cMxcL4ELl6d2gRRu0dCRKri3WbVekEop27KaXQ==}
     engines: {node: '>=22'}
 
-  conventional-changelog-conventionalcommits@10.4.1:
-    resolution: {integrity: sha512-jS1LRFSbRoAr6JbhhRy1JYfNNUj5LM3+v49hRE03CgccsiYqgdVj/RTmrw4J1rylrqijHwdOlJWiJa61JHOgHg==}
+  conventional-changelog-conventionalcommits@10.4.2:
+    resolution: {integrity: sha512-kc3D84Ljlocr3NR2vvz0CNoaZAjHZq2T6dN61gsXB81jowO9nc1ucQr3xmVPnwfyfABWi3gf3eUbN0ZoF8/iHw==}
     engines: {node: '>=22'}
 
-  conventional-commits-parser@7.1.5:
-    resolution: {integrity: sha512-k+KGBaz5+kLad1LGWR2QbmOnFAX66AmKYfsmm4fXUjpVSFI6c6WgL9Vr8P71OXZyXpWPXS0yxKvrSPGNDCFchw==}
+  conventional-commits-parser@7.1.6:
+    resolution: {integrity: sha512-24xPCpLfsfrvxODfeEQAWy075a3+3hmi2ROWTk8yTS9vM61gI2xhjDJzWAf/gfMG1dp+s9YipCbKAewD+QjBVA==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -2401,16 +2419,6 @@ packages:
   diff@8.0.4:
     resolution: {integrity: sha512-DPi0FmjiSU5EvQV0++GFDOJ9ASQUVFh5kD+OzOnYdi7n3Wpm9hWWGfB/O2blfHcMVTL5WkQXSnRiK9makhrcnw==}
     engines: {node: '>=0.3.1'}
-
-  dts-resolver@3.0.0:
-    resolution: {integrity: sha512-1T1f+z+4tl9XD+m+0HBgWoL/nm0bOIffyWaUuUSBlFg/86IWvfx+wjNaO/ybU0AJzG9/Mi5hBUgGV6zCmWEN7Q==}
-    engines: {node: ^22.18.0 || >=24.0.0}
-    deprecated: 'Deprecated: oxc-resolver now has a built-in .d.ts resolver. Use ResolverFactory#resolveDtsSync from oxc-resolver >= 11.25.0 instead. See https://github.com/sxzz/dts-resolver#migration'
-    peerDependencies:
-      oxc-resolver: '>=11.0.0'
-    peerDependenciesMeta:
-      oxc-resolver:
-        optional: true
 
   effect@4.2.1:
     resolution: {integrity: sha512-8iAVVp7ERkoZ/UnvdLryTMv84qJZTdcBHDJgKuPWsfZNrIvcE+otuWtFeEXvobvCmJqoJ++V18Va7ZjNbF2+xw==}
@@ -3117,28 +3125,6 @@ packages:
     resolution: {integrity: sha512-g6QUff04oZpHs0eG5p83rFLhHeV00ug/Yf9nZM6fLeUrPguBTkTQOdpAWWspMh55TZfVQDPaN3NQJfbVRAxdIw==}
     engines: {iojs: '>=1.0.0', node: '>=0.10.0'}
 
-  rolldown-plugin-dts@0.30.5:
-    resolution: {integrity: sha512-mG66KL/fHhHhzBjRgz7Qu15KIT+7jUpUAd3Mk0bGFNVAmQGjwXFTGgk1VmHXM/MnOiAkL6PdFuOV8cKj3Qy4zw==}
-    engines: {node: ^22.18.0 || ^24.11.0 || >=26.0.0}
-    peerDependencies:
-      '@volar/typescript': ~2.4.0
-      '@vue/language-core': ^3.2.0
-      rolldown: ^1.2.0
-      tsrs: '*'
-      typescript: ^5.0.0 || ^6.0.0 || ~7.0.0 || ~7.1.0-0
-      vue-tsc: ^3.2.0
-    peerDependenciesMeta:
-      '@volar/typescript':
-        optional: true
-      '@vue/language-core':
-        optional: true
-      tsrs:
-        optional: true
-      typescript:
-        optional: true
-      vue-tsc:
-        optional: true
-
   rolldown-plugin-dts@0.31.3:
     resolution: {integrity: sha512-LpBw1Svo9yx/MTzo5zeFpnmsFCpmMm+3Iq+/lYVoV83XTpEtjElcoSdmcAVuXRYP4UU6MynvISdmPw5Fl6gQSg==}
     engines: {node: ^22.18.0 || ^24.11.0 || >=26.0.0}
@@ -3282,8 +3268,8 @@ packages:
     resolution: {integrity: sha512-b/8GRMdnY4cqkfCLyaFpTGIv1qwfi3oT0mWaepwT++6Z/ZrYehNfZZ2JDKVLKGhNoEkS3IIB1ELtCT0XS5DtOA==}
     engines: {node: '>=20.0.0'}
 
-  tinyexec@1.5.1:
-    resolution: {integrity: sha512-ncVVchJeBcLMSNzA59tp8kx2Z6KYoQxMexzwWxBAA5NctPBN2iJxAlfRAgIGAnnTCevY3MPO0MA2aPE070LYfw==}
+  tinyexec@1.6.0:
+    resolution: {integrity: sha512-0NVlXz0MHQ2c6UkCEgasj3w0M8hMj3KBF1Gy35yH0yJtOowfcoRj3pei9jZYJz5a4Z4MMLL/S7/5d2Tg0fX4Cw==}
     engines: {node: '>=18'}
 
   tinyglobby@0.2.17:
@@ -3621,7 +3607,7 @@ snapshots:
       launch-editor: 2.14.2
       package-manager-detector: 1.10.0
       semver: 7.8.6
-      tinyexec: 1.5.1
+      tinyexec: 1.6.0
 
   '@changesets/config@4.1.0':
     dependencies:
@@ -3636,7 +3622,7 @@ snapshots:
   '@changesets/format@0.1.3':
     dependencies:
       package-manager-detector: 1.10.0
-      tinyexec: 1.5.1
+      tinyexec: 1.6.0
 
   '@changesets/get-dependents-graph@3.0.1':
     dependencies:
@@ -3649,7 +3635,7 @@ snapshots:
       '@changesets/types': 7.1.0
       '@manypkg/get-packages': 3.1.0
       picomatch: 4.0.7
-      tinyexec: 1.5.1
+      tinyexec: 1.6.0
 
   '@changesets/parse@1.1.0':
     dependencies:
@@ -3694,15 +3680,15 @@ snapshots:
       fast-wrap-ansi: 0.2.4
       sisteransi: 2.0.1
 
-  '@commitlint/cli@21.3.0(conventional-commits-parser@7.1.5)(typescript@7.1.0-beta)':
+  '@commitlint/cli@21.3.0(conventional-commits-parser@7.1.6)(typescript@7.1.0-beta)':
     dependencies:
       '@commitlint/config-conventional': 21.3.0
       '@commitlint/format': 21.3.0
       '@commitlint/lint': 21.3.0
       '@commitlint/load': 21.3.0(typescript@7.1.0-beta)
-      '@commitlint/read': 21.3.0(conventional-commits-parser@7.1.5)
+      '@commitlint/read': 21.3.0(conventional-commits-parser@7.1.6)
       '@commitlint/types': 21.3.0
-      tinyexec: 1.5.1
+      tinyexec: 1.6.0
       yargs: 18.2.1
     transitivePeerDependencies:
       - conventional-commits-filter
@@ -3712,7 +3698,7 @@ snapshots:
   '@commitlint/config-conventional@21.3.0':
     dependencies:
       '@commitlint/types': 21.3.0
-      conventional-changelog-conventionalcommits: 10.4.1
+      conventional-changelog-conventionalcommits: 10.4.2
 
   '@commitlint/config-validator@21.3.0':
     dependencies:
@@ -3762,15 +3748,15 @@ snapshots:
   '@commitlint/parse@21.3.0':
     dependencies:
       '@commitlint/types': 21.3.0
-      conventional-changelog-angular: 9.4.1
-      conventional-commits-parser: 7.1.5
+      conventional-changelog-angular: 9.4.2
+      conventional-commits-parser: 7.1.6
 
-  '@commitlint/read@21.3.0(conventional-commits-parser@7.1.5)':
+  '@commitlint/read@21.3.0(conventional-commits-parser@7.1.6)':
     dependencies:
       '@commitlint/top-level': 21.2.0
       '@commitlint/types': 21.3.0
-      '@conventional-changelog/git-client': 3.2.0(conventional-commits-parser@7.1.5)
-      tinyexec: 1.5.1
+      '@conventional-changelog/git-client': 3.2.1(conventional-commits-parser@7.1.6)
+      tinyexec: 1.6.0
     transitivePeerDependencies:
       - conventional-commits-filter
       - conventional-commits-parser
@@ -3798,18 +3784,18 @@ snapshots:
 
   '@commitlint/types@21.3.0':
     dependencies:
-      conventional-commits-parser: 7.1.5
+      conventional-commits-parser: 7.1.6
       picocolors: 1.1.1
 
-  '@conventional-changelog/git-client@3.2.0(conventional-commits-parser@7.1.5)':
+  '@conventional-changelog/git-client@3.2.1(conventional-commits-parser@7.1.6)':
     dependencies:
       '@simple-libs/child-process-utils': 2.0.0
-      '@simple-libs/stream-utils': 2.0.0
+      '@simple-libs/stream-utils': 2.0.1
       verkit: 0.5.0
     optionalDependencies:
-      conventional-commits-parser: 7.1.5
+      conventional-commits-parser: 7.1.6
 
-  '@conventional-changelog/template@1.4.1': {}
+  '@conventional-changelog/template@1.4.2': {}
 
   '@effect/platform-node-shared@4.2.1(effect@4.2.1)':
     dependencies:
@@ -3834,36 +3820,36 @@ snapshots:
     dependencies:
       effect: 4.2.1
 
-  '@effect/tsgo-darwin-arm64@0.74.4':
+  '@effect/tsgo-darwin-arm64@0.79.0':
     optional: true
 
-  '@effect/tsgo-darwin-x64@0.74.4':
+  '@effect/tsgo-darwin-x64@0.79.0':
     optional: true
 
-  '@effect/tsgo-linux-arm64@0.74.4':
+  '@effect/tsgo-linux-arm64@0.79.0':
     optional: true
 
-  '@effect/tsgo-linux-arm@0.74.4':
+  '@effect/tsgo-linux-arm@0.79.0':
     optional: true
 
-  '@effect/tsgo-linux-x64@0.74.4':
+  '@effect/tsgo-linux-x64@0.79.0':
     optional: true
 
-  '@effect/tsgo-win32-arm64@0.74.4':
+  '@effect/tsgo-win32-arm64@0.79.0':
     optional: true
 
-  '@effect/tsgo-win32-x64@0.74.4':
+  '@effect/tsgo-win32-x64@0.79.0':
     optional: true
 
-  '@effect/tsgo@0.74.4':
+  '@effect/tsgo@0.79.0':
     optionalDependencies:
-      '@effect/tsgo-darwin-arm64': 0.74.4
-      '@effect/tsgo-darwin-x64': 0.74.4
-      '@effect/tsgo-linux-arm': 0.74.4
-      '@effect/tsgo-linux-arm64': 0.74.4
-      '@effect/tsgo-linux-x64': 0.74.4
-      '@effect/tsgo-win32-arm64': 0.74.4
-      '@effect/tsgo-win32-x64': 0.74.4
+      '@effect/tsgo-darwin-arm64': 0.79.0
+      '@effect/tsgo-darwin-x64': 0.79.0
+      '@effect/tsgo-linux-arm': 0.79.0
+      '@effect/tsgo-linux-arm64': 0.79.0
+      '@effect/tsgo-linux-x64': 0.79.0
+      '@effect/tsgo-win32-arm64': 0.79.0
+      '@effect/tsgo-win32-x64': 0.79.0
 
   '@effect/vitest@4.2.1(effect@4.2.1)(vitest@5.1.2)':
     dependencies:
@@ -3989,7 +3975,7 @@ snapshots:
 
   '@effected/config-file@0.43.1(@effected/glob@0.27.1(effect@4.2.1))(@effected/jsonc@0.27.0(effect@4.2.1))(@effected/toml@0.24.0(effect@4.2.1))(@effected/walker@0.38.1(@effected/glob@0.27.1(effect@4.2.1))(effect@4.2.1))(@effected/yaml@0.34.2(effect@4.2.1))(effect@4.2.1)':
     dependencies:
-      '@effected/files': 0.15.0(effect@4.2.1)
+      '@effected/files': 0.15.1(effect@4.2.1)
       '@effected/glob': 0.27.1(effect@4.2.1)
       '@effected/source': 0.5.1
       '@effected/walker': 0.38.1(@effected/glob@0.27.1(effect@4.2.1))(effect@4.2.1)
@@ -4023,6 +4009,10 @@ snapshots:
     dependencies:
       effect: 4.2.1
 
+  '@effected/files@0.15.1(effect@4.2.1)':
+    dependencies:
+      effect: 4.2.1
+
   '@effected/git@0.46.0(effect@4.2.1)':
     dependencies:
       '@effected/files': 0.13.0(effect@4.2.1)
@@ -4039,12 +4029,18 @@ snapshots:
       '@effected/source': 0.5.1
       effect: 4.2.1
 
-  '@effected/github-actions@0.46.6(@effect/platform-node@4.2.1(effect@4.2.1)(redis@6.4.0))(@effected/jsonc@0.27.0(effect@4.2.1))(@effected/toml@0.24.0(effect@4.2.1))(effect@4.2.1)(supports-color@8.1.1)':
+  '@effected/git@0.49.4(effect@4.2.1)':
+    dependencies:
+      '@effected/files': 0.15.1(effect@4.2.1)
+      '@effected/source': 0.5.1
+      effect: 4.2.1
+
+  '@effected/github-actions@0.46.7(@effect/platform-node@4.2.1(effect@4.2.1)(redis@6.4.0))(@effected/jsonc@0.27.0(effect@4.2.1))(@effected/toml@0.24.0(effect@4.2.1))(effect@4.2.1)(supports-color@8.1.1)':
     dependencies:
       '@effect/platform-node': 4.2.1(effect@4.2.1)(redis@6.4.0)
       '@effected/crypto': 0.11.0(effect@4.2.1)
-      '@effected/git': 0.49.3(effect@4.2.1)
-      '@effected/github': 0.41.0(effect@4.2.1)
+      '@effected/git': 0.49.4(effect@4.2.1)
+      '@effected/github': 0.42.0(effect@4.2.1)
       '@effected/github-commands': 0.11.0
       '@effected/glob': 0.27.1(effect@4.2.1)
       '@effected/http': 0.1.1(effect@4.2.1)
@@ -4052,9 +4048,9 @@ snapshots:
       '@effected/markdown': 0.43.0(@effected/jsonc@0.27.0(effect@4.2.1))(@effected/toml@0.24.0(effect@4.2.1))(@effected/yaml@0.34.2(effect@4.2.1))(effect@4.2.1)
       '@effected/npm': 0.41.1(@effect/platform-node@4.2.1(effect@4.2.1)(redis@6.4.0))(@effected/semver@0.26.0(effect@4.2.1))(effect@4.2.1)
       '@effected/oidc': 0.7.3(effect@4.2.1)
-      '@effected/sbom': 0.24.5(@effect/platform-node@4.2.1(effect@4.2.1)(redis@6.4.0))(effect@4.2.1)(supports-color@8.1.1)
+      '@effected/sbom': 0.24.6(@effect/platform-node@4.2.1(effect@4.2.1)(redis@6.4.0))(effect@4.2.1)(supports-color@8.1.1)
       '@effected/semver': 0.26.0(effect@4.2.1)
-      '@effected/templates': 0.24.3(effect@4.2.1)
+      '@effected/templates': 0.24.4(effect@4.2.1)
       '@effected/walker': 0.38.1(@effected/glob@0.27.1(effect@4.2.1))(effect@4.2.1)
       '@effected/yaml': 0.34.2(effect@4.2.1)
       effect: 4.2.1
@@ -4093,7 +4089,7 @@ snapshots:
       '@octokit/types': 18.0.0
       effect: 4.2.1
 
-  '@effected/github@0.41.0(effect@4.2.1)':
+  '@effected/github@0.42.0(effect@4.2.1)':
     dependencies:
       '@effected/crypto': 0.11.0(effect@4.2.1)
       '@effected/github-references': 0.16.0(effect@4.2.1)
@@ -4261,6 +4257,17 @@ snapshots:
     transitivePeerDependencies:
       - '@effect/platform-node'
 
+  '@effected/package-json@0.35.13(@effect/platform-node@4.2.1(effect@4.2.1)(redis@6.4.0))(effect@4.2.1)':
+    dependencies:
+      '@effected/files': 0.15.1(effect@4.2.1)
+      '@effected/jsonc': 0.27.0(effect@4.2.1)
+      '@effected/npm': 0.41.1(@effect/platform-node@4.2.1(effect@4.2.1)(redis@6.4.0))(@effected/semver@0.26.0(effect@4.2.1))(effect@4.2.1)
+      '@effected/semver': 0.26.0(effect@4.2.1)
+      '@effected/spdx': 0.22.0(effect@4.2.1)
+      effect: 4.2.1
+    transitivePeerDependencies:
+      - '@effect/platform-node'
+
   '@effected/package-json@0.35.5(@effect/platform-node@4.2.1(effect@4.2.1)(redis@6.4.0))(effect@4.2.1)':
     dependencies:
       '@effected/files': 0.13.0(effect@4.2.1)
@@ -4272,9 +4279,9 @@ snapshots:
     transitivePeerDependencies:
       - '@effect/platform-node'
 
-  '@effected/plugin@0.16.2(@effect/tsgo@0.74.4)(@types/node@26.6.12)(effect@4.2.1)(tsx@4.23.16)(typescript@7.1.0-beta)':
+  '@effected/plugin@0.17.0(@effect/tsgo@0.79.0)(@types/node@26.6.12)(effect@4.2.1)(tsx@4.23.16)(typescript@7.1.0-beta)':
     dependencies:
-      '@effect/tsgo': 0.74.4
+      '@effect/tsgo': 0.79.0
       '@microsoft/api-extractor': 7.61.1(@types/node@26.6.12)
       '@microsoft/tsdoc': 0.17.1
       '@microsoft/tsdoc-config': 0.18.3
@@ -4284,7 +4291,7 @@ snapshots:
       jiti: 2.7.0
       react: 19.3.1
       rolldown: 1.5.1
-      rolldown-plugin-dts: 0.30.5(rolldown@1.5.1)(typescript@7.1.0-beta)
+      rolldown-plugin-dts: 0.31.3(rolldown@1.5.1)(typescript@7.1.0-beta)
       tsdown: 0.23.11(@tsdown/exe@0.23.11)(tsx@4.23.16)(typescript@7.1.0-beta)
       typescript: 7.1.0-beta
     optionalDependencies:
@@ -4297,7 +4304,6 @@ snapshots:
       - '@volar/typescript'
       - '@vue/language-core'
       - '@yuku-toolchain/wasm'
-      - oxc-resolver
       - publint
       - react-devtools-core
       - tsrs
@@ -4324,11 +4330,11 @@ snapshots:
       '@effected/yaml': 0.34.2(effect@4.2.1)
       effect: 4.2.1
 
-  '@effected/sbom@0.24.5(@effect/platform-node@4.2.1(effect@4.2.1)(redis@6.4.0))(effect@4.2.1)(supports-color@8.1.1)':
+  '@effected/sbom@0.24.6(@effect/platform-node@4.2.1(effect@4.2.1)(redis@6.4.0))(effect@4.2.1)(supports-color@8.1.1)':
     dependencies:
       '@effected/crypto': 0.11.0(effect@4.2.1)
       '@effected/oidc': 0.7.3(effect@4.2.1)
-      '@effected/package-json': 0.35.12(@effect/platform-node@4.2.1(effect@4.2.1)(redis@6.4.0))(effect@4.2.1)
+      '@effected/package-json': 0.35.13(@effect/platform-node@4.2.1(effect@4.2.1)(redis@6.4.0))(effect@4.2.1)
       '@effected/spdx': 0.22.0(effect@4.2.1)
       '@sigstore/bundle': 5.0.1
       '@sigstore/sign': 5.1.3(supports-color@8.1.1)
@@ -4344,9 +4350,9 @@ snapshots:
       '@effected/semver': 0.26.0(effect@4.2.1)
       effect: 4.2.1
 
-  '@effected/schemastore@0.38.1(effect@4.2.1)':
+  '@effected/schemastore@0.38.2(effect@4.2.1)':
     dependencies:
-      '@effected/files': 0.15.0(effect@4.2.1)
+      '@effected/files': 0.15.1(effect@4.2.1)
       '@effected/semver': 0.26.0(effect@4.2.1)
       effect: 4.2.1
 
@@ -4375,9 +4381,9 @@ snapshots:
       '@effected/files': 0.13.0(effect@4.2.1)
       effect: 4.2.1
 
-  '@effected/templates@0.24.3(effect@4.2.1)':
+  '@effected/templates@0.24.4(effect@4.2.1)':
     dependencies:
-      '@effected/files': 0.15.0(effect@4.2.1)
+      '@effected/files': 0.15.1(effect@4.2.1)
       effect: 4.2.1
 
   '@effected/toml@0.24.0(effect@4.2.1)':
@@ -4414,7 +4420,7 @@ snapshots:
       '@effected/jsonc': 0.27.0(effect@4.2.1)
       '@effected/lockfiles': 0.33.0(@effected/bun@0.3.10(@effect/platform-node@4.2.1(effect@4.2.1)(redis@6.4.0))(@effected/semver@0.26.0(effect@4.2.1))(effect@4.2.1))(@effected/glob@0.26.1(effect@4.2.1))(@effected/npm@0.39.0(@effect/platform-node@4.2.1(effect@4.2.1)(redis@6.4.0))(@effected/semver@0.26.0(effect@4.2.1))(effect@4.2.1))(@effected/pnpm@0.6.0(@effected/npm@0.39.0(@effect/platform-node@4.2.1(effect@4.2.1)(redis@6.4.0))(@effected/semver@0.26.0(effect@4.2.1))(effect@4.2.1))(@effected/semver@0.26.0(effect@4.2.1))(effect@4.2.1))(@effected/semver@0.26.0(effect@4.2.1))(effect@4.2.1)
       '@effected/npm': 0.39.0(@effect/platform-node@4.2.1(effect@4.2.1)(redis@6.4.0))(@effected/semver@0.26.0(effect@4.2.1))(effect@4.2.1)
-      '@effected/package-json': 0.35.12(@effect/platform-node@4.2.1(effect@4.2.1)(redis@6.4.0))(effect@4.2.1)
+      '@effected/package-json': 0.35.13(@effect/platform-node@4.2.1(effect@4.2.1)(redis@6.4.0))(effect@4.2.1)
       '@effected/pnpm': 0.6.0(@effected/npm@0.39.0(@effect/platform-node@4.2.1(effect@4.2.1)(redis@6.4.0))(@effected/semver@0.26.0(effect@4.2.1))(effect@4.2.1))(@effected/semver@0.26.0(effect@4.2.1))(effect@4.2.1)
       '@effected/semver': 0.26.0(effect@4.2.1)
       '@effected/walker': 0.37.1(@effected/glob@0.26.1(effect@4.2.1))(effect@4.2.1)
@@ -4427,12 +4433,12 @@ snapshots:
     dependencies:
       '@effected/bun': 0.3.10(@effect/platform-node@4.2.1(effect@4.2.1)(redis@6.4.0))(@effected/semver@0.26.0(effect@4.2.1))(effect@4.2.1)
       '@effected/commands': 0.29.0(effect@4.2.1)
-      '@effected/git': 0.49.3(effect@4.2.1)
+      '@effected/git': 0.49.4(effect@4.2.1)
       '@effected/glob': 0.27.1(effect@4.2.1)
       '@effected/jsonc': 0.27.0(effect@4.2.1)
       '@effected/lockfiles': 0.37.1(@effected/bun@0.3.10(@effect/platform-node@4.2.1(effect@4.2.1)(redis@6.4.0))(@effected/semver@0.26.0(effect@4.2.1))(effect@4.2.1))(@effected/glob@0.27.1(effect@4.2.1))(@effected/npm@0.41.1(@effect/platform-node@4.2.1(effect@4.2.1)(redis@6.4.0))(@effected/semver@0.26.0(effect@4.2.1))(effect@4.2.1))(@effected/pnpm@0.9.1(@effected/npm@0.41.1(@effect/platform-node@4.2.1(effect@4.2.1)(redis@6.4.0))(@effected/semver@0.26.0(effect@4.2.1))(effect@4.2.1))(@effected/semver@0.26.0(effect@4.2.1))(effect@4.2.1))(@effected/semver@0.26.0(effect@4.2.1))(effect@4.2.1)
       '@effected/npm': 0.41.1(@effect/platform-node@4.2.1(effect@4.2.1)(redis@6.4.0))(@effected/semver@0.26.0(effect@4.2.1))(effect@4.2.1)
-      '@effected/package-json': 0.35.12(@effect/platform-node@4.2.1(effect@4.2.1)(redis@6.4.0))(effect@4.2.1)
+      '@effected/package-json': 0.35.13(@effect/platform-node@4.2.1(effect@4.2.1)(redis@6.4.0))(effect@4.2.1)
       '@effected/pnpm': 0.9.1(@effected/npm@0.41.1(@effect/platform-node@4.2.1(effect@4.2.1)(redis@6.4.0))(@effected/semver@0.26.0(effect@4.2.1))(effect@4.2.1))(@effected/semver@0.26.0(effect@4.2.1))(effect@4.2.1)
       '@effected/semver': 0.26.0(effect@4.2.1)
       '@effected/walker': 0.38.1(@effected/glob@0.27.1(effect@4.2.1))(effect@4.2.1)
@@ -5089,10 +5095,10 @@ snapshots:
     transitivePeerDependencies:
       - '@effect/platform-node'
 
-  '@savvy-web/silk@5.1.22(@changesets/cli@3.2.0)(@commitlint/cli@21.3.0(conventional-commits-parser@7.1.5)(typescript@7.1.0-beta))(@commitlint/config-conventional@21.3.0)(@types/bun@1.5.0)(@types/node@26.6.12)(@vitest/coverage-istanbul@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/expect@5.1.2)(husky@9.1.7)(lint-staged@17.7.0)(markdownlint-cli2-formatter-codequality@0.0.8(markdownlint-cli2@0.24.2(supports-color@8.1.1)))(markdownlint-cli2@0.24.2(supports-color@8.1.1))(react@19.3.1)(redis@6.4.0)(tsx@4.23.16)(turbo@2.11.17)(typescript@7.1.0-beta)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1))(vitest@5.1.2)':
+  '@savvy-web/silk@5.1.22(@changesets/cli@3.2.0)(@commitlint/cli@21.3.0(conventional-commits-parser@7.1.6)(typescript@7.1.0-beta))(@commitlint/config-conventional@21.3.0)(@types/bun@1.5.0)(@types/node@26.6.12)(@vitest/coverage-istanbul@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/expect@5.1.2)(husky@9.1.7)(lint-staged@17.7.0)(markdownlint-cli2-formatter-codequality@0.0.8(markdownlint-cli2@0.24.2(supports-color@8.1.1)))(markdownlint-cli2@0.24.2(supports-color@8.1.1))(react@19.3.1)(redis@6.4.0)(tsx@4.23.16)(turbo@2.11.17)(typescript@7.1.0-beta)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1))(vitest@5.1.2)':
     dependencies:
       '@changesets/cli': 3.2.0
-      '@commitlint/cli': 21.3.0(conventional-commits-parser@7.1.5)(typescript@7.1.0-beta)
+      '@commitlint/cli': 21.3.0(conventional-commits-parser@7.1.6)(typescript@7.1.0-beta)
       '@commitlint/config-conventional': 21.3.0
       '@effect/platform-node': 4.2.1(effect@4.2.1)(redis@6.4.0)
       '@effected/changesets': 0.18.0(@effect/platform-node@4.2.1(effect@4.2.1)(redis@6.4.0))(@effected/markdown-lint@0.5.2(@effected/toml@0.24.0(effect@4.2.1))(effect@4.2.1))(@effected/markdown@0.39.0(@effected/jsonc@0.27.0(effect@4.2.1))(@effected/toml@0.24.0(effect@4.2.1))(@effected/yaml@0.34.0(effect@4.2.1))(effect@4.2.1))(@effected/npm@0.39.0(@effect/platform-node@4.2.1(effect@4.2.1)(redis@6.4.0))(@effected/semver@0.26.0(effect@4.2.1))(effect@4.2.1))(effect@4.2.1)
@@ -5157,9 +5163,9 @@ snapshots:
 
   '@simple-libs/child-process-utils@2.0.0':
     dependencies:
-      '@simple-libs/stream-utils': 2.0.0
+      '@simple-libs/stream-utils': 2.0.1
 
-  '@simple-libs/stream-utils@2.0.0': {}
+  '@simple-libs/stream-utils@2.0.1': {}
 
   '@sindresorhus/merge-streams@4.0.0': {}
 
@@ -5168,7 +5174,7 @@ snapshots:
   '@tsdown/exe@0.23.11(tsdown@0.23.11)':
     dependencies:
       obug: 3.0.0
-      tinyexec: 1.5.1
+      tinyexec: 1.6.0
       tsdown: 0.23.11(@tsdown/exe@0.23.11)(tsx@4.23.16)(typescript@7.1.0-beta)
       verkit: 0.5.0
 
@@ -5654,17 +5660,17 @@ snapshots:
 
   content-type@3.1.1: {}
 
-  conventional-changelog-angular@9.4.1:
+  conventional-changelog-angular@9.4.2:
     dependencies:
-      '@conventional-changelog/template': 1.4.1
+      '@conventional-changelog/template': 1.4.2
 
-  conventional-changelog-conventionalcommits@10.4.1:
+  conventional-changelog-conventionalcommits@10.4.2:
     dependencies:
-      '@conventional-changelog/template': 1.4.1
+      '@conventional-changelog/template': 1.4.2
 
-  conventional-commits-parser@7.1.5:
+  conventional-commits-parser@7.1.6:
     dependencies:
-      '@simple-libs/stream-utils': 2.0.0
+      '@simple-libs/stream-utils': 2.0.1
       argue-cli: 3.2.1
 
   convert-source-map@2.0.0: {}
@@ -5701,8 +5707,6 @@ snapshots:
       dequal: 2.0.3
 
   diff@8.0.4: {}
-
-  dts-resolver@3.0.0: {}
 
   effect@4.2.1: {}
 
@@ -6066,7 +6070,7 @@ snapshots:
     dependencies:
       picomatch: 4.0.7
       string-argv: 0.4.0
-      tinyexec: 1.5.1
+      tinyexec: 1.6.0
     optionalDependencies:
       yaml: 2.9.1
 
@@ -6491,19 +6495,6 @@ snapshots:
 
   reusify@1.1.0: {}
 
-  rolldown-plugin-dts@0.30.5(rolldown@1.5.1)(typescript@7.1.0-beta):
-    dependencies:
-      dts-resolver: 3.0.0
-      get-tsconfig: 5.0.0-beta.7
-      obug: 3.0.0
-      rolldown: 1.5.1
-      yuku: 0.30.2
-    optionalDependencies:
-      typescript: 7.1.0-beta
-    transitivePeerDependencies:
-      - '@yuku-toolchain/wasm'
-      - oxc-resolver
-
   rolldown-plugin-dts@0.31.3(rolldown@1.5.1)(typescript@7.1.0-beta):
     dependencies:
       get-tsconfig: 5.0.0-beta.7
@@ -6627,7 +6618,7 @@ snapshots:
 
   tinybench@6.2.5: {}
 
-  tinyexec@1.5.1: {}
+  tinyexec@1.6.0: {}
 
   tinyglobby@0.2.17:
     dependencies:
@@ -6653,7 +6644,7 @@ snapshots:
       picomatch: 4.0.7
       rolldown: 1.5.1
       rolldown-plugin-dts: 0.31.3(rolldown@1.5.1)(typescript@7.1.0-beta)
-      tinyexec: 1.5.1
+      tinyexec: 1.6.0
       tinyglobby: 0.2.17
       tinyps: 0.5.2
       unconfig-core: 7.5.0
@@ -6763,7 +6754,7 @@ snapshots:
       picomatch: 4.0.7
       std-env: 4.3.0
       tinybench: 6.2.5
-      tinyexec: 1.5.1
+      tinyexec: 1.6.0
       tinyglobby: 0.2.17
       vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1)
       why-is-node-running: 3.2.1
